@@ -1,0 +1,203 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background: linear-gradient(to bottom, #fff5f5, #ffe6e6);
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #b30000, #ff0000);
+    color: white;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url('../images/banner.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 48px;
+    color: white;
+    text-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+/* SECTION */
+.section-title {
+    font-size: 28px;
+    color: #b30000;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: gold;
+    display: block;
+    margin: 10px auto;
+}
+
+/* CARD GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #b30000;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+}
+
+footer {
+    background: linear-gradient(135deg, #8b0000, #b30000);
+    color: gold;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+    position: relative;
+}
+
+footer p {
+    font-size: 20px;
+    font-style: italic;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+}
+
+footer::before {
+    content: "🌸";
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    font-size: 30px;
+}
+
+footer::after {
+    content: "🌸";
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font-size: 30px;
+}
+
+/* FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+form button {
+    padding: 10px 20px;
+    background: #b30000;
+    color: white;
+    border: none;
+    border-radius: 30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+
+nav a.active {
+    background: yellow;
+    color: red;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+.card-img {
+    width: 100%;        
+    max-height: 200px;  
+    object-fit: cover;  
+    border-radius: 5px;
+}
